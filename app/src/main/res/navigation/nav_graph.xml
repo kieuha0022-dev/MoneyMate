@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.mywallet.ui.home.HomeFragment"
+        android:label="Trang chủ"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_addEditTransactionFragment"
+            app:destination="@id/addEditTransactionFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditTransactionFragment"
+        android:name="com.example.mywallet.ui.add.AddEditTransactionFragment"
+        android:label="Thêm / Sửa Giao dịch"
+        tools:layout="@layout/fragment_add_edit" />
+
+    <fragment
+        android:id="@+id/categoryFragment"
+        android:name="com.example.mywallet.ui.category.CategoryFragment"
+        android:label="Danh mục"
+        tools:layout="@layout/fragment_category" />
+
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.example.mywallet.ui.statistics.StatisticsFragment"
+        android:label="Thống kê"
+        tools:layout="@layout/fragment_statistics" />
+
+</navigation>

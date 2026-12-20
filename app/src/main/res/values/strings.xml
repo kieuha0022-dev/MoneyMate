@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">MoneyMate - Quản lý Chi tiêu</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_category">Danh mục</string>
+    <string name="nav_statistics">Thống kê</string>
+
+    <!-- Home screen -->
+    <string name="current_balance">Số dư hiện tại</string>
+    <string name="total_income">Tổng thu</string>
+    <string name="total_expense">Tổng chi</string>
+    <string name="search_hint">Tìm kiếm ghi chú, danh mục...</string>
+    <string name="empty_transactions">Chưa có giao dịch nào trong tháng này</string>
+    <string name="add_transaction_desc">Thêm giao dịch mới</string>
+
+    <!-- Filter Chips -->
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_income">Thu</string>
+    <string name="filter_expense">Chi</string>
+
+    <!-- Add/Edit screen -->
+    <string name="type_expense">Khoản Chi</string>
+    <string name="type_income">Khoản Thu</string>
+    <string name="hint_amount">Số tiền (VND)</string>
+    <string name="hint_category">Danh mục</string>
+    <string name="hint_date">Ngày giao dịch (dd/MM/yyyy)</string>
+    <string name="hint_note">Ghi chú (tùy chọn)</string>
+    <string name="btn_save_transaction">LƯU GIAO DỊCH</string>
+    <string name="btn_update_transaction">CẬP NHẬT GIAO DỊCH</string>
+    <string name="error_empty_amount">Vui lòng nhập số tiền</string>
+    <string name="error_invalid_amount">Số tiền phải lớn hơn 0</string>
+    <string name="error_empty_category">Vui lòng chọn danh mục</string>
+
+    <!-- Category screen -->
+    <string name="title_categories">Danh mục Cố định</string>
+    <string name="label_expense_categories">Khoản Chi:</string>
+    <string name="label_income_categories">Khoản Thu:</string>
+    <string name="content_expense_categories">• Ăn uống\n• Di chuyển\n• Học tập\n• Mua sắm\n• Giải trí\n• Hóa đơn\n• Khác</string>
+    <string name="content_income_categories">• Lương\n• Tiền được cho\n• Khác</string>
+
+    <!-- Statistics screen -->
+    <string name="title_statistics_report">Báo cáo thu chi</string>
+    <string name="label_difference">Chênh lệch (Thu - Chi):</string>
+    <string name="chart_expense_title">Biểu đồ chi tiêu theo danh mục</string>
+    <string name="chart_trend_title">Biểu đồ thu chi theo thời gian</string>
+    <string name="no_chart_data">Không có dữ liệu chi tiêu</string>
+
+    <!-- Dialog -->
+    <string name="dialog_delete_title">Xóa giao dịch</string>
+    <string name="dialog_delete_message">Bạn có chắc chắn muốn xóa giao dịch này không?</string>
+    <string name="btn_delete">Xóa</string>
+    <string name="btn_cancel">Hủy</string>
+</resources>
